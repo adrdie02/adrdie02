@@ -1,16 +1,39 @@
-## Hi there 👋
+<h1 align="center">Hello there, I'm Adrian! 👋</h1>
+<h3 align="center">aka Adri</h3>
 
-<!--
-**adrdie02/adrdie02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a tech enthusiast deeply passionate about web development.I have embraced the exciting journey of coding and problem-solving. Currently, I am furthering my expertise through studies in web application development. I thrive on challenges, value lifelong learning, and strive to grow as a professional every day.
+
+
+## 📚 Education
+
+- Currently Studying:
+    - Web Application Development 
+
+- Completed:
+    - Intermediate Vocational Training in Microcomputer Systems and Networks
+    - Humanities Baccalaureate
+
+
+## 🏁 Objectives
+
+I am committed to becoming a high-quality programmer and developer. I enjoy learning new technologies and continuously developing my skills to stay up-to-date and deliver the best solutions possible.
+
+
+## 🛠 Skills
+
+[![Skills](https://skillicons.dev/icons?i=js,html,css,java,mysql,python,react,node)](https://skillicons.dev)
+
+## ✏️ IDE
+[![Skills](https://skillicons.dev/icons?i=vscode)](https://skillicons.dev)
+
+
+## 🔗 Get in touch
+- 📧 **Email:** [adrdie02@gmail.com](mailto:adrdie02@gmail.com)
+- 🌐 **LinkedIn:** [Adrián Muñoz Diego](https://www.linkedin.com/in/adrmundie)
+
+<!---
+Thx for see my README. I appreciate it.
+--->
