@@ -24,7 +24,7 @@ I am committed to becoming a high-quality programmer and developer. I enjoy lear
 
 ## 🛠 Skills
 
-[![Skills](https://skillicons.dev/icons?i=js,html,css,java,mysql,python,react,node)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=js,html,css,java,mysql,python,react,nodejs)](https://skillicons.dev)
 
 ## ✏️ IDE
 [![Skills](https://skillicons.dev/icons?i=vscode)](https://skillicons.dev)
