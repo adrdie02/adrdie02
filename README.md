@@ -10,11 +10,12 @@ I'm a tech enthusiast deeply passionate about web development.I have embraced th
 ## 📚 Education
 
 - Currently Studying:
-    - Web Application Development 
+    - Various new programming languages and skills
 
 - Completed:
     - Intermediate Vocational Training in Microcomputer Systems and Networks
     - Humanities Baccalaureate
+    - Web Application Development 
 
 
 ## 🏁 Objectives
